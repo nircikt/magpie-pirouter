@@ -1,0 +1,9 @@
+{
+  "package": "magpie-pirouter",
+  "name": "PiRouter",
+  "providers": ["pirouter"],
+  "summary": {
+    "en": "PiRouter reverse-proxy provider: 63-model live catalog, free-model aware, OpenAI/Anthropic/Gemini path passthrough, precise error mapping",
+    "zh": "PiRouter 反代 provider：63 模型动态目录、免费模型标记、OpenAI/Anthropic/Gemini 路径透传、精确错误映射"
+  }
+}

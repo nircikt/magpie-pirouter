@@ -1,0 +1,44 @@
+{
+  "name": "magpie-pirouter",
+  "version": "0.1.0",
+  "description": "Magpie provider plugin for PiRouter (pirouter.ai): OpenAI-compatible multi-vendor gateway, dynamic model catalog, free-model aware, API-key login",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "files": [
+    "index.mjs",
+    "src",
+    "scripts/check.mjs",
+    "scripts/verify-release.mjs",
+    "README.md",
+    "CHANGELOG.md",
+    "ERROR-CODES.md",
+    "docs"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "provider",
+    "pirouter"
+  ],
+  "magpie": {
+    "name": "PiRouter",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyMmQzZWUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2MzY2ZjEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjMGIxMjIwIi8+PHBhdGggZD0iTTI2IDQ0aDc2TTQ2IDQ0YzAgMjYtNiAzOC0xNiA0Nk04MiA0NHYzMGMwIDEwIDYgMTQgMTYgMTYiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+",
+    "providers": {
+      "pirouter": {
+        "id": "pirouter",
+        "name": "PiRouter",
+        "website": "https://pirouter.ai"
+      }
+    },
+    "maxConcurrency": 4
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "check": "node scripts/check.mjs"
+  }
+}
